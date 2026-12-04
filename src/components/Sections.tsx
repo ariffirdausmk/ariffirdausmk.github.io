@@ -66,7 +66,15 @@ export function Projects() {
               <h3 className="card__title">{p.title}</h3>
               <span className="meta mono">{p.year}</span>
             </header>
+            {p.org && <p className="muted small mono">{p.org}</p>}
             <p>{p.summary}</p>
+            {p.highlights && p.highlights.length > 0 && (
+              <ul className="bullets">
+                {p.highlights.map((h) => (
+                  <li key={h}>{h}</li>
+                ))}
+              </ul>
+            )}
             <Tags items={p.tech} />
             {p.links && p.links.length > 0 && (
               <div className="card__links">

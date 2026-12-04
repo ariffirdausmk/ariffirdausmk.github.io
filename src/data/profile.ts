@@ -40,10 +40,10 @@ export const profile = {
   role: 'Software Engineer',
   location: 'Malaysia',
   tagline:
-    'I build reliable software with a soft spot for databases, backend systems and data at scale.',
+    'I build scalable backend systems and cloud-native applications, with a focus on enterprise architecture and reliable software delivery.',
   about: [
-    'I’m a Software Engineer at PETRONAS Digital, where I’m the internal technical lead for an enterprise quality-management platform on AWS. I graduated in Computer Science from The Pennsylvania State University (B.S., 2023).',
-    'My interests sit where software meets data: designing sound database schemas, writing systems-level code in C and C++, and processing large datasets with PySpark. I pick up new environments quickly and care about shipping work that is well documented and easy to maintain.',
+    "I'm a Software Engineer at PETRONAS Digital, currently contributing to two enterprise platforms. I serve as the internal technical lead for an enterprise quality-management platform, driving technical direction across its cloud-native microservices architecture on AWS EKS, application development, DevOps and technical governance. I'm also actively involved in developing a vendor performance management platform, focusing on backend engineering, AWS infrastructure, CI/CD pipelines, data migration and integration with internal and external systems.",
+    'My experience spans full-stack development, backend systems, cloud infrastructure and enterprise system integration. I graduated with a B.S. in Computer Science from The Pennsylvania State University in 2023. I enjoy tackling complex engineering challenges, adapting to evolving requirements and delivering reliable solutions that support business objectives.',
   ],
   // Optional contact links: leave a field empty to hide it.
   email: '',
@@ -60,13 +60,24 @@ export const experience: Experience[] = [
     org: 'PETRONAS Digital',
     period: '2023 — Present',
     location: 'Kuala Lumpur, Malaysia',
-    summary: 'Building internal platforms for engineering and operations teams, from low-code apps to cloud-native systems on AWS.',
+    summary:
+      'Delivering enterprise software solutions spanning application development, backend engineering, cloud architecture and technical governance. Contribute to platform development and integration, AWS infrastructure, CI/CD and data workflows while guiding engineering practices and coordinating across development and infrastructure teams.',
     highlights: [
-      '2026 — Present: Internal technical lead for an enterprise quality-management platform (web + iOS/Android) running as microservices on AWS EKS. Guide the team on DevOps, software development and database design.',
-      '2024 — 2026: Built a real-time drone asset tracking platform with a live map, two-way pilot messaging, live video streaming and email alerts (Next.js, NestJS, AWS).',
-      '2023 — 2024: Developed a scaffolding management system on OutSystems covering requests, approvals and contract management.',
+      '2026 — Present | Enterprise Quality Management: Serving as internal technical lead for a web and mobile enterprise platform built on AWS EKS and a microservices architecture. Drive technical direction, guide application and database design, oversee DevOps practices and coordinate cloud infrastructure dependencies across teams.',
+      '2026 — Present | Vendor Performance & Delivery Management: Contribute primarily to backend engineering, CI/CD pipelines, AWS ECS infrastructure provisioning and configuration, database changes, data migration and synchronisation, and integrations with internal and external systems. Support rapid, iterative delivery as requirements evolve.',
+      '2024 — 2026 | Drone Asset Tracking: Developed a real-time drone asset tracking platform featuring live geospatial monitoring, two-way pilot communication, video streaming and automated notifications. Contributed to the full-stack application and AWS serverless architecture.',
+      '2023 — 2024 | Scaffolding Management: Developed an enterprise workflow application using OutSystems to manage scaffolding requests, reviews, approvals, rejections and automated request status tracking.',
     ],
-    tech: ['AWS', 'Kubernetes (EKS)', 'Next.js', 'NestJS', 'OutSystems'],
+    tech: [
+      'AWS',
+      'Kubernetes (EKS)',
+      'Docker',
+      'Next.js',
+      'NestJS',
+      'TypeScript',
+      'OutSystems',
+      'Azure DevOps',
+    ],
   },
 ]
 
@@ -76,70 +87,152 @@ export const projects: Project[] = [
     year: '2026 — Present',
     org: 'PETRONAS Digital · Technical Lead',
     summary:
-      'A web and mobile platform that brings separate quality-management systems and processes together in one place.',
+      'An enterprise quality-management platform designed to consolidate multiple quality-management systems and business processes into a unified web and mobile application.',
     highlights: [
-      'Own the technical direction of a microservices architecture on AWS EKS, backed by Lambda, CloudFront, AWS Glue and Secrets Manager.',
-      'Guide the team on DevOps, software development practices and database design.',
-      'Lead the setup of the iOS and Android apps.',
+      'Drive the technical direction of a cloud-native microservices architecture deployed on AWS EKS.',
+      'Guide backend development, database design, DevOps practices and integration across application services.',
+      'Lead technical coordination for iOS and Android application development.',
+      'Coordinate cloud architecture and deployment integrations involving AWS services.',
     ],
-    tech: ['AWS EKS', 'Microservices', 'Lambda', 'CloudFront', 'AWS Glue', 'iOS', 'Android'],
+    tech: [
+      'AWS EKS',
+      'Microservices',
+      'AWS Lambda',
+      'Amazon API Gateway',
+      'Amazon CloudFront',
+      'Amazon S3',
+      'AWS Glue',
+      'AWS Secrets Manager',
+      'iOS',
+      'Android',
+    ],
+  },
+  {
+    title: 'Vendor Performance & Delivery Management Platform',
+    year: '2026',
+    org: 'PETRONAS Digital',
+    summary:
+      'An internal platform that supports vendor project execution and delivery management by consolidating data from multiple internal and external systems to calculate, monitor and track performance metrics.',
+    highlights: [
+      'Developed backend services and integrations to consolidate execution data from multiple internal and external systems.',
+      'Worked on the AWS ECS-based deployment architecture for the web application and API, including infrastructure provisioning and configuration.',
+      'Built and maintained CI/CD pipelines to support rapid, iterative delivery as requirements evolved.',
+      'Designed and managed database changes, data migration and synchronisation workflows.',
+      'Implemented data processing and synchronisation using AWS Lambda and AWS Glue.',
+      'Delivered enhancements in an agile environment with evolving requirements and constrained resources.',
+    ],
+    tech: [
+      'Next.js',
+      'AWS ECS',
+      'AWS Lambda',
+      'AWS Glue',
+      'CI/CD',
+      'Database Design',
+      'Data Migration',
+      'System Integration',
+    ],
   },
   {
     title: 'Real-time Drone Asset Tracking Platform',
     year: '2024 — 2026',
     org: 'PETRONAS Digital',
-    summary: 'A web application that tracks and manages drones and related assets in real time.',
+    summary:
+      'A real-time drone asset tracking platform providing geospatial monitoring, pilot communication and live video streaming through a unified web application.',
     highlights: [
-      'Live map showing where assets are as their data updates.',
-      'Two-way messaging with drone pilots over WebSockets, plus email notifications for key events.',
-      'Serverless web and API on AWS Lambda; live streaming service on EC2 with Kinesis Video Streams and Kinesis Data Streams.',
+      'Developed a live tracking dashboard with map-based visualisation of drone locations and asset information.',
+      'Implemented two-way communication between operators and drone pilots using WebSockets.',
+      'Integrated automated email notifications for important operational events.',
+      'Built a serverless backend using AWS Lambda, with a dedicated video streaming service on EC2.',
+      'Integrated Amazon Kinesis Video Streams and Kinesis Data Streams to support live video and streaming data workflows.',
     ],
-    tech: ['Next.js', 'NestJS', 'TypeScript', 'WebSockets', 'Lambda', 'EC2', 'Kinesis'],
+    tech: [
+      'Next.js',
+      'NestJS',
+      'TypeScript',
+      'WebSockets',
+      'AWS Lambda',
+      'Amazon EC2',
+      'Kinesis Video Streams',
+      'Kinesis Data Streams',
+    ],
   },
   {
     title: 'Scaffolding Management System',
     year: '2023 — 2024',
     org: 'PETRONAS Digital',
     summary:
-      'A low-code application that handles scaffolding requests, approvals and contract management in one workflow.',
-    tech: ['OutSystems', 'Low-code'],
+      'An OutSystems-based low-code application that streamlines scaffolding request management, covering request submission, review, approval and rejection. Developed the system dashboard and key components of the request forms and data tables, with automated status updates and request lifecycle tracking.',
+    tech: ['OutSystems', 'Low-code Development', 'Workflow Automation'],
   },
   {
     title: 'Memory Allocator in C',
     year: '2022',
     summary:
-      'Reimplemented the C standard library allocator — malloc, free and realloc — on top of a linked-list free list, reaching 86% memory utilisation, with full documentation and defensive error handling.',
-    tech: ['C', 'Systems programming', 'Linked lists'],
+      'Implemented a custom dynamic memory allocator in C, recreating the functionality of malloc, free and realloc using a linked-list-based free list. Achieved 86% memory utilisation through memory management optimisations, with defensive error handling and comprehensive documentation.',
+    tech: ['C', 'Systems Programming', 'Memory Management', 'Linked Lists'],
   },
   {
     title: 'Hospital Database Management System',
     year: '2022',
     summary:
-      'A web app backed by a normalised multi-table MySQL schema with proper keys and indexes. Staff can insert, update, query and delete patient and doctor records directly from the site.',
+      'Developed a web-based hospital database management system backed by a normalised MySQL relational database. Implemented CRUD functionality for patient and doctor records, supported by relational keys and database indexes.',
     tech: ['PHP', 'MySQL', 'SQL', 'HTML/CSS'],
   },
   {
     title: 'Indoor Navigation — HackPSU',
     year: '2022',
     summary:
-      'Built in a 24-hour hackathon: a Python mapping tool that gives step-by-step directions inside a Penn State building. I owned the user interface, including the main menu and navigation options.',
+      'Developed a Python-based indoor navigation tool during a 24-hour HackPSU hackathon. Responsible for the user interface, including the main menu and navigation options, as part of a four-member team.',
     tech: ['Python', 'Hackathon', 'Team of 4'],
   },
   {
     title: 'Insurance Customer Database',
     year: '2019 — 2021',
     summary:
-      'Group project to design and manage a customer database for an insurance company, earning the highest distinction grade. A related team project produced a database design and risk-management calculations for a company.',
-    tech: ['Java', 'MySQL', 'Database design'],
+      'Contributed to academic database projects involving the design and management of an insurance customer database, as well as database design and risk-management calculations for a company. The database project received the highest distinction grade.',
+    tech: ['Java', 'MySQL', 'Database Design'],
   },
 ]
 
 export const skills: { group: string; items: string[] }[] = [
-  { group: 'Languages', items: ['C', 'C++', 'Python', 'Java', 'PHP', 'SQL'] },
-  { group: 'Data', items: ['MySQL', 'PySpark', 'Schema design', 'Indexing & query tuning'] },
   {
-    group: 'Foundations',
-    items: ['Data structures & algorithms', 'Operating systems', 'Computer organisation', 'OOP'],
+    group: 'Programming Languages',
+    items: ['TypeScript', 'JavaScript', 'C', 'C++', 'Python', 'Java', 'PHP', 'SQL'],
+  },
+  {
+    group: 'Backend & Frameworks',
+    items: ['Node.js', 'NestJS', 'Next.js', 'REST APIs', 'WebSockets', 'OutSystems'],
+  },
+  {
+    group: 'Cloud & Infrastructure',
+    items: [
+      'AWS',
+      'Kubernetes',
+      'EKS',
+      'ECS',
+      'Lambda',
+      'API Gateway',
+      'CloudFront',
+      'S3',
+      'EC2',
+    ],
+  },
+  {
+    group: 'DevOps & Automation',
+    items: ['Docker', 'Azure DevOps', 'CI/CD', 'AWS IAM', 'OIDC'],
+  },
+  {
+    group: 'Databases & Data',
+    items: ['PostgreSQL', 'MySQL', 'DynamoDB', 'Database Design', 'PySpark'],
+  },
+  {
+    group: 'Computer Science',
+    items: [
+      'Data Structures & Algorithms',
+      'Operating Systems',
+      'Object-Oriented Programming',
+      'Memory Management',
+    ],
   },
 ]
 
@@ -151,7 +244,7 @@ export const education: Education[] = [
     grade: 'CGPA 3.71',
     logo: '/images/pennstate.png',
     details:
-      'Coursework: Object-oriented Programming, Computer Organization & Design, Operating Systems, Data Structures & Algorithms, Database Management Systems, Programming Models for Big Data.',
+      'Coursework: Data Structures & Algorithms, Operating Systems, Computer Organisation & Design, Database Management Systems, Object-Oriented Programming, Programming Models for Big Data.',
   },
   {
     school: 'Taylor’s University',
@@ -174,12 +267,12 @@ export const achievements: Achievement[] = [
     title: 'Research Assistant, Universiti Malaysia Terengganu',
     year: '2016 — 2017',
     summary:
-      'Collected data for a herbal wound-healing gel that won a distinction award at an innovation competition in Japan.',
+      'Worked as a research assistant collecting data for a herbal wound-healing gel research project, which received a distinction award at an international innovation competition in Japan.',
   },
   {
     title: 'National Science Challenge — Finalist',
     year: '2016',
     summary:
-      'Represented Terengganu and reached the four-team final at UKM after a week of Biology, Chemistry and Physics challenges.',
+      'Represented Terengganu at the National Science Challenge, reaching the final four teams at Universiti Kebangsaan Malaysia after a week of multidisciplinary Biology, Chemistry and Physics challenges.',
   },
 ]

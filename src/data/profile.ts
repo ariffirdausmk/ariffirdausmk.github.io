@@ -16,7 +16,9 @@ export type Experience = {
 export type Project = {
   title: string
   year: string
+  org?: string
   summary: string
+  highlights?: string[]
   tech: string[]
   links?: Link[]
 }
@@ -40,7 +42,7 @@ export const profile = {
   tagline:
     'I build reliable software with a soft spot for databases, backend systems and data at scale.',
   about: [
-    'I’m a Software Engineer at PETRONAS Digital and a Computer Science graduate of The Pennsylvania State University (B.S., 2023).',
+    'I’m a Software Engineer at PETRONAS Digital, where I’m the internal technical lead for an enterprise quality-management platform on AWS. I graduated in Computer Science from The Pennsylvania State University (B.S., 2023).',
     'My interests sit where software meets data: designing sound database schemas, writing systems-level code in C and C++, and processing large datasets with PySpark. I pick up new environments quickly and care about shipping work that is well documented and easy to maintain.',
   ],
   // Optional contact links: leave a field empty to hide it.
@@ -58,14 +60,50 @@ export const experience: Experience[] = [
     org: 'PETRONAS Digital',
     period: '2023 — Present',
     location: 'Kuala Lumpur, Malaysia',
-    summary: 'Building software for PETRONAS’s digital and data initiatives.',
-    // TODO: add 2–4 concrete, outcome-focused highlights (what you built, scale, impact).
-    highlights: [],
-    tech: [],
+    summary: 'Building internal platforms for engineering and operations teams, from low-code apps to cloud-native systems on AWS.',
+    highlights: [
+      '2026 — Present: Internal technical lead for an enterprise quality-management platform (web + iOS/Android) running as microservices on AWS EKS. Guide the team on DevOps, software development and database design.',
+      '2024 — 2026: Built a real-time drone asset tracking platform with a live map, two-way pilot messaging, live video streaming and email alerts (Next.js, NestJS, AWS).',
+      '2023 — 2024: Developed a scaffolding management system on OutSystems covering requests, approvals and contract management.',
+    ],
+    tech: ['AWS', 'Kubernetes (EKS)', 'Next.js', 'NestJS', 'OutSystems'],
   },
 ]
 
 export const projects: Project[] = [
+  {
+    title: 'Enterprise Quality Management Platform',
+    year: '2026 — Present',
+    org: 'PETRONAS Digital · Technical Lead',
+    summary:
+      'A web and mobile platform that brings separate quality-management systems and processes together in one place.',
+    highlights: [
+      'Own the technical direction of a microservices architecture on AWS EKS, backed by Lambda, CloudFront, AWS Glue and Secrets Manager.',
+      'Guide the team on DevOps, software development practices and database design.',
+      'Lead the setup of the iOS and Android apps.',
+    ],
+    tech: ['AWS EKS', 'Microservices', 'Lambda', 'CloudFront', 'AWS Glue', 'iOS', 'Android'],
+  },
+  {
+    title: 'Real-time Drone Asset Tracking Platform',
+    year: '2024 — 2026',
+    org: 'PETRONAS Digital',
+    summary: 'A web application that tracks and manages drones and related assets in real time.',
+    highlights: [
+      'Live map showing where assets are as their data updates.',
+      'Two-way messaging with drone pilots over WebSockets, plus email notifications for key events.',
+      'Serverless web and API on AWS Lambda; live streaming service on EC2 with Kinesis Video Streams and Kinesis Data Streams.',
+    ],
+    tech: ['Next.js', 'NestJS', 'TypeScript', 'WebSockets', 'Lambda', 'EC2', 'Kinesis'],
+  },
+  {
+    title: 'Scaffolding Management System',
+    year: '2023 — 2024',
+    org: 'PETRONAS Digital',
+    summary:
+      'A low-code application that handles scaffolding requests, approvals and contract management in one workflow.',
+    tech: ['OutSystems', 'Low-code'],
+  },
   {
     title: 'Memory Allocator in C',
     year: '2022',
